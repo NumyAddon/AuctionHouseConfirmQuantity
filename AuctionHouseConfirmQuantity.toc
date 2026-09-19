@@ -1,4 +1,4 @@
-## Interface: @toc-version-midnight@, @toc-version-retail@, @toc-version-mists@, @toc-version-cata@
+## Interface: @toc-version-midnight@, @toc-version-retail@, @toc-version-forever@, @toc-version-mists@, @toc-version-cata@
 #@debug@
 ## Interface: 120000
 #@end-debug@
