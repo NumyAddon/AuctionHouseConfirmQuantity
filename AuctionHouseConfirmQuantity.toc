@@ -1,6 +1,6 @@
 ## Interface: @toc-version-midnight@, @toc-version-retail@, @toc-version-forever@, @toc-version-mists@, @toc-version-cata@
 #@debug@
-## Interface: 120000
+## Interface: 120000, 16001
 #@end-debug@
 ## Version: @project-version@
 ## Title: Auction House - Confirm Quantity
